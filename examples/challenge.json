@@ -1,0 +1,197 @@
+{
+  "version": "2.0.0",
+  "model": "muse-glimmer-1.5-30b",
+  "temperature": 0,
+  "profile": "challenge",
+  "seed": 42,
+  "items": [
+    {
+      "case_id": "lab_gloss",
+      "text": "[\"re ta ka fu si\", \"lo mo ni\", \"re ta fu ni si\", \"ta mo ka si\"]",
+      "finish_reason": "stop",
+      "input_chars": 293,
+      "max_tokens": 4096,
+      "latency_ms": 4656,
+      "first_ms": 4602,
+      "prompt_tokens": 333,
+      "completion_tokens": 1212,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "logic_witnesses",
+      "text": "ABFH",
+      "finish_reason": "stop",
+      "input_chars": 162,
+      "max_tokens": 4096,
+      "latency_ms": 10168,
+      "first_ms": 10162,
+      "prompt_tokens": 273,
+      "completion_tokens": 3221,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "lab_strata",
+      "text": "{\"raw\": [-417, 1750], \"adjusted\": [13, 500], \"reversal\": true}",
+      "finish_reason": "stop",
+      "input_chars": 254,
+      "max_tokens": 4096,
+      "latency_ms": 4224,
+      "first_ms": 4176,
+      "prompt_tokens": 306,
+      "completion_tokens": 1465,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "prog_snapshot",
+      "text": "{\"reads\":[14,6,8,4,14,14],\"aborted\":[6],\"final\":{\"a\":11,\"b\":18,\"c\":12,\"d\":28}}",
+      "finish_reason": "stop",
+      "input_chars": 526,
+      "max_tokens": 6144,
+      "latency_ms": 16607,
+      "first_ms": 16534,
+      "prompt_tokens": 473,
+      "completion_tokens": 4205,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "lab_cube",
+      "text": "{\"tops\": \"DAC\", \"final\": \"CDEABF\"}",
+      "finish_reason": "stop",
+      "input_chars": 229,
+      "max_tokens": 6144,
+      "latency_ms": 8270,
+      "first_ms": 8245,
+      "prompt_tokens": 294,
+      "completion_tokens": 3198,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "logic_necklace",
+      "text": "",
+      "finish_reason": "length",
+      "input_chars": 168,
+      "max_tokens": 6144,
+      "latency_ms": 31131,
+      "first_ms": null,
+      "prompt_tokens": 263,
+      "completion_tokens": 6144,
+      "cached_tokens": 145,
+      "status": "truncated"
+    },
+    {
+      "case_id": "ops_deploy",
+      "text": "",
+      "finish_reason": "length",
+      "input_chars": 518,
+      "max_tokens": 8192,
+      "latency_ms": 45388,
+      "first_ms": null,
+      "prompt_tokens": 478,
+      "completion_tokens": 8192,
+      "cached_tokens": 145,
+      "status": "truncated"
+    },
+    {
+      "case_id": "lab_collide",
+      "text": "[[[2,1],[\"12\",\"3\",\"4\"]],[[7,2],[\"12\",\"34\"]],[[135,32],[\"1234\"]]]",
+      "finish_reason": "stop",
+      "input_chars": 263,
+      "max_tokens": 8192,
+      "latency_ms": 7848,
+      "first_ms": 7801,
+      "prompt_tokens": 340,
+      "completion_tokens": 2172,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "prog_sql",
+      "text": "[[69,2,9,75],[92,2,5,40],[16,4,2,10],[21,2,8,68],[88,2,4,37],[61,4,1,1],[34,2,9,70],[48,2,5,33],[22,4,2,8]]",
+      "finish_reason": "stop",
+      "input_chars": 1007,
+      "max_tokens": 6144,
+      "latency_ms": 7807,
+      "first_ms": 7715,
+      "prompt_tokens": 571,
+      "completion_tokens": 3262,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "ops_recall",
+      "text": "[[\"P198\",\"M472\",\"R737\"],[\"P309\",\"M982\",\"R139\"],[\"P407\",\"M705\",\"R951\"],[\"P522\",\"M643\",\"R781\"],[\"P755\",\"M784\",\"R267\"],[\"P831\",\"M760\",\"R385\"]]",
+      "finish_reason": "stop",
+      "input_chars": 4031,
+      "max_tokens": 8192,
+      "latency_ms": 23779,
+      "first_ms": 23706,
+      "prompt_tokens": 2257,
+      "completion_tokens": 7545,
+      "cached_tokens": 145,
+      "status": "pass"
+    },
+    {
+      "case_id": "logic_worlds",
+      "text": "",
+      "finish_reason": "length",
+      "input_chars": 379,
+      "max_tokens": 8192,
+      "latency_ms": 45835,
+      "first_ms": null,
+      "prompt_tokens": 405,
+      "completion_tokens": 8192,
+      "cached_tokens": 145,
+      "status": "truncated"
+    },
+    {
+      "case_id": "lab_pairs",
+      "text": "{\"observed\": 58, \"ties\": 6, \"extreme\": 28, \"p\": [7, 128]}",
+      "finish_reason": "stop",
+      "input_chars": 228,
+      "max_tokens": 8192,
+      "latency_ms": 9556,
+      "first_ms": 9501,
+      "prompt_tokens": 307,
+      "completion_tokens": 2580,
+      "cached_tokens": 145,
+      "status": "pass"
+    }
+  ],
+  "pilot": {
+    "seed": 913,
+    "profile": "expert",
+    "muse": {
+      "logic_game": {
+        "text": "",
+        "finish_reason": "length",
+        "completion_tokens": 8192,
+        "max_tokens": 8192,
+        "status": "truncated"
+      },
+      "prog_synthesis": {
+        "text": "",
+        "finish_reason": "length",
+        "completion_tokens": 12288,
+        "max_tokens": 12288,
+        "status": "truncated"
+      },
+      "lab_shadow": {
+        "text": "{\"min\":7,\"ways\":2,\"must\":[[0,1,1],[0,2,0],[1,0,0],[1,0,2],[1,1,1],[2,1,2]]}",
+        "finish_reason": "stop",
+        "completion_tokens": 4202,
+        "max_tokens": 8192,
+        "status": "pass"
+      }
+    },
+    "isolated_no_tool_sessions": {
+      "logic_game": "{\"margin\":-2,\"moves\":[\"R1\",\"R1\",\"R1\",\"R1\",\"L2\",\"L2\",\"L1\"]}",
+      "lab_shadow": "{\"min\":7,\"ways\":2,\"must\":[[0,1,1],[0,2,0],[1,0,0],[1,0,2],[1,1,1],[2,1,2]]}",
+      "prog_synthesis": "AAABSPM"
+    }
+  }
+}

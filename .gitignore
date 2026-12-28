@@ -1,0 +1,10 @@
+data/
+*.sqlite*
+*.db*
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+.DS_Store
+.ruff_cache/

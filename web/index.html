@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Context Check · 本地模型评测</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand"><img src="/icon.svg" width="33" height="33" alt="" />Context Check</div>
+      <nav id="nav"></nav>
+      <div id="models"></div>
+      <div class="sidefoot">
+        <button data-act="help" id="help">使用说明</button>
+        <div id="health"><i class="dot"></i>连接中</div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <h1 id="page">首页</h1>
+        <div class="actions" id="actions"></div>
+      </header>
+      <div id="content" aria-live="polite">正在读取本地评测记录…</div>
+    </main>
+    <dialog id="modal"><div id="panel"></div></dialog>
+    <div role="status" id="toast"></div>
+  </body>
+</html>
